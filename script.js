@@ -610,6 +610,7 @@ function analyzePlayer() {
                     method: "POST",
                     body: JSON.stringify({
                         sheetName: sheetName,
+                        playerType: isBatter ? "batter" : "pitcher",
                         playerId: info.playerId,
                         rowData: rowData
                     })
