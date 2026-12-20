@@ -628,3 +628,7 @@ function analyzePlayer() {
         });
     }
 }
+function clearPlayerData() {
+    document.getElementById("playerData").innerHTML = "";
+    document.getElementById("result").innerHTML = "";
+}
