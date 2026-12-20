@@ -596,6 +596,9 @@ function analyzePlayer() {
         ` : `
             <p>${!eligibility.eligible ? "受賞資格がないため登録できません。" : "ランク未到達のため登録できません。"}</p>
         `}
+        <button onclick="clearPlayerData()" class="clear-button">
+            入力をクリアする
+        </button>
     `;
     // 登録ボタンのクリック処理
     if (!eligibility.eligible || !sheetName) {
